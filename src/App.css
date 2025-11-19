@@ -1,0 +1,154 @@
+:root{
+  --bg:#faf8f5;
+  --card:#ffffff;
+  --muted:#6b6b6b;
+  --accent:#e07a5f;
+  --green:#27ae60;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+  --maxw:1100px;
+}
+
+*{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:#222;
+  display:flex;
+  justify-content:center;
+  padding:24px;
+}
+
+.app{
+  width:100%;
+  max-width:var(--maxw);
+  background:transparent;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.header h1{
+  margin:6px 0;
+  font-size:2.4rem;
+  color:#222;
+}
+
+.tagline{
+  color:var(--muted);
+  margin:0;
+}
+
+.container{
+  background:transparent;
+  padding:16px;
+}
+
+.info{
+  background:var(--card);
+  padding:12px 16px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  display:flex;
+  gap:18px;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+.category{
+  margin-top:18px;
+}
+
+.category h2{
+  margin:8px 0;
+  color:#333;
+}
+
+.list{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap:14px;
+}
+
+.menu-card{
+  background:var(--card);
+  border-radius:10px;
+  padding:12px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+
+.menu-card-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.dish-name{
+  margin:0;
+  font-size:1.05rem;
+}
+
+.price{
+  font-weight:700;
+  color:var(--accent);
+}
+
+.category{
+  font-size:0.85rem;
+  color:var(--muted);
+  margin:6px 0;
+}
+
+.desc{
+  flex:1;
+  color:#444;
+  margin:8px 0;
+}
+
+.card-footer{
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+.veg-badge{
+  background:rgba(39,174,96,0.12);
+  color:var(--green);
+  padding:6px 8px;
+  border-radius:12px;
+  font-size:0.85rem;
+  font-weight:600;
+}
+
+.non-veg-badge{
+  background:rgba(224,122,95,0.08);
+  color:var(--accent);
+  padding:6px 8px;
+  border-radius:12px;
+  font-size:0.85rem;
+  font-weight:600;
+}
+
+.footer{
+  margin-top:18px;
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  box-shadow:var(--shadow);
+  display:flex;
+  gap:12px;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+a{ color:var(--accent); text-decoration:none; }
+a:hover{ text-decoration:underline; }
